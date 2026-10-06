@@ -8,7 +8,7 @@ Contato: contato@diogozura.com · Instagram: https://www.instagram.com/diogo_zra
 
 - [Início](https://www.diogozura.com/): Apresentação geral, com foco em automação de atendimento com IA para provedores de internet/telecom, além de serviços de desenvolvimento de sites e sistemas sob medida.
 - [Serviços](https://www.diogozura.com/servicos): Catálogo de serviços — sites e landing pages, soluções para telecom, projetos sob medida.
-- [Implantação IXC + OPA Suite](https://www.diogozura.com/ixc-opa-suite): Serviço específico para provedores de internet (ISPs) — implantação e integração do ERP IXC Provedor com o atendimento omnichannel OPA Suite, incluindo automação com IA, atendimento 24h, controle de massiva, boleto automático e relatórios. Público-alvo: empresas de telecom/provedores de internet no Brasil.
+- [Implantação IXC + OPA Suite](https://www.monit360.solutions/ixc-opa-suite): Serviço específico para provedores de internet (ISPs) — implantação e integração do ERP IXC Provedor com o atendimento omnichannel OPA Suite, incluindo automação com IA, atendimento 24h, controle de massiva, boleto automático e relatórios. Público-alvo: empresas de telecom/provedores de internet no Brasil.
 - [Portfólio](https://www.diogozura.com/portfolio): Projetos entregues, incluindo automação e tecnologia para os provedores de internet Grajaú Fibra e VNT Fibra.
 - [Sobre](https://www.diogozura.com/sobre): Quem é Diogo Zura.
 

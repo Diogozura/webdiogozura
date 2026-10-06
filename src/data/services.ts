@@ -14,7 +14,7 @@ export const serviceItems: ServiceItem[] = [
     title: 'Automação de atendimento para telecom',
     description: 'Implantação de IXC + OPA Suite com IA para provedores de internet: atendimento automatizado, controle de massiva e integrações.',
     features: ['Automação de atendimento com IA', 'Integração IXC + OPA Suite', 'Suporte à operação'],
-    href: '/ixc-opa-suite',
+    href: 'https://www.monit360.solutions/ixc-opa-suite',
     hrefLabel: 'Ver implantação IXC + OPA Suite',
   },
   {

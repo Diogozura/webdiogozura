@@ -30,7 +30,7 @@ export default function Home() {
         </p>
         <p className={styles.location}>📍 Atendo Cotia, São Paulo e região — e 100% remoto para todo o Brasil.</p>
         <div className={styles.ctaRow}>
-          <Link href="/ixc-opa-suite" className="btn btnPrimary">
+          <Link href="https://www.monit360.solutions/ixc-opa-suite" className="btn btnPrimary">
             Ver implantação IXC + OPA Suite
           </Link>
           <a href={INSTAGRAM_DM_URL} target="_blank" rel="noreferrer" className="btn btnGhost">
@@ -45,7 +45,7 @@ export default function Home() {
             </div>
             <h3>Automação para provedores de telecom</h3>
             <p>Implantação de IXC + OPA Suite com IA: atendimento automatizado, controle de massiva e boleto automático.</p>
-            <Link href="/ixc-opa-suite" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, marginTop: 12, fontWeight: 600 }}>
+            <Link href="https://www.monit360.solutions/ixc-opa-suite" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, marginTop: 12, fontWeight: 600 }}>
               Saiba mais <ArrowRightIcon size={14} />
             </Link>
           </Reveal>

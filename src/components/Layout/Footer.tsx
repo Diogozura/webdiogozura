@@ -17,7 +17,7 @@ export function Footer() {
           </div>
 
           <nav className={styles.links}>
-            <Link href="/ixc-opa-suite">IXC + OPA Suite</Link>
+            <Link href="https://www.monit360.solutions/ixc-opa-suite">IXC + OPA Suite</Link>
             <Link href="/servicos">Serviços</Link>
             <Link href="/portfolio">Portfólio</Link>
             {/* <Link href="/consultoria">Consultoria</Link> */}

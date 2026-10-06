@@ -7,7 +7,7 @@ import styles from './Header.module.css';
 
 const LINKS = [
   { href: '/', label: 'Início' },
-  { href: '/ixc-opa-suite', label: 'IXC + OPA Suite' },
+  { href: 'https://www.monit360.solutions/ixc-opa-suite', label: 'IXC + OPA Suite' },
   { href: '/servicos', label: 'Serviços' },
   { href: '/portfolio', label: 'Portfólio' },
   { href: '/sobre', label: 'Sobre' },
