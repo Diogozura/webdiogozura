@@ -116,3 +116,18 @@
   opacity: 0.9;
   margin-bottom: 24px;
 }
+
+.briefingHead {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.briefingHead h2 {
+  font-size: clamp(24px, 4vw, 32px);
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.briefingHead p {
+  color: var(--text-muted);
+}

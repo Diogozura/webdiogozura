@@ -1,17 +1,36 @@
 # Diogo Zura
 
-> Desenvolvedor freelancer em Cotia, São Paulo (Brasil), com atendimento remoto para todo o país. Especialista em automação de atendimento com IA para empresas de telecomunicações (provedores de internet / ISPs), e também cria sites e sistemas sob medida para outros negócios.
+> Diogo Zura é desenvolvedor formado em Análise e Desenvolvimento de Sistemas (ADS) e fundador do Monit360. Faz sites para empresas, posicionamento na internet (SEO e GEO), sistemas sob medida e automação de processos. É especialista em automação de atendimento com IA para provedores de internet (ISPs): integra o ERP IXC Provedor à plataforma OPA Suite com agentes de IA no WhatsApp, aviso de massiva e 2ª via automática. Base em Cotia, São Paulo, com atendimento remoto para todo o Brasil.
 
-Contato: contato@diogozura.com · Instagram: https://www.instagram.com/diogo_zra/ · CNPJ 63.778.205/0001-12
+## Serviços
+
+- Sites para empresas: institucionais, landing pages e páginas de vendas, a partir de R$ 200.
+- Posicionamento na internet: SEO técnico e de conteúdo, GEO (otimização para buscas com IA como ChatGPT, Gemini e Perplexity), Google Meu Negócio e dados estruturados.
+- Sistemas e automação de processos: sistemas web, dashboards, integrações via API e automação de rotinas internas.
+- Automação de atendimento para provedores de internet: integração IXC Provedor + OPA Suite com IA, via Monit360.
+
+## Empresas atendidas
+
+Grajaú Fibra e VNT Fibra (provedores de internet), Mariana Karas — Psicóloga, VK Mármores e Granitos, Juliana Camargo Personal e RX Social.
+
+Contato: contato@diogozura.com · WhatsApp: +55 11 99124-9136 · LinkedIn: https://www.linkedin.com/in/diogo-s-251bb5192/ · Instagram: https://www.instagram.com/diogo_zra/ · CNPJ 63.778.205/0001-12
 
 ## Páginas
 
-- [Início](https://www.diogozura.com/): Apresentação geral, com foco em automação de atendimento com IA para provedores de internet/telecom, além de serviços de desenvolvimento de sites e sistemas sob medida.
-- [Serviços](https://www.diogozura.com/servicos): Catálogo de serviços — sites e landing pages, soluções para telecom, projetos sob medida.
-- [Implantação IXC + OPA Suite](https://www.monit360.solutions/ixc-opa-suite): Serviço específico para provedores de internet (ISPs) — implantação e integração do ERP IXC Provedor com o atendimento omnichannel OPA Suite, incluindo automação com IA, atendimento 24h, controle de massiva, boleto automático e relatórios. Público-alvo: empresas de telecom/provedores de internet no Brasil.
-- [Portfólio](https://www.diogozura.com/portfolio): Projetos entregues, incluindo automação e tecnologia para os provedores de internet Grajaú Fibra e VNT Fibra.
-- [Sobre](https://www.diogozura.com/sobre): Quem é Diogo Zura.
+- [Início](https://www.diogozura.com/): Visão geral dos serviços, empresas atendidas, prévias dos sites desenvolvidos e perguntas frequentes.
+- [Serviços](https://www.diogozura.com/servicos): Sites para empresas, SEO e GEO, sistemas sob medida, automação de processos e automação para provedores de internet.
+- [Portfólio](https://www.diogozura.com/portfolio): Projetos com os provedores de internet Grajaú Fibra e VNT Fibra, além de sites institucionais.
+- [Sobre](https://www.diogozura.com/sobre): Trajetória de Diogo Zura, do primeiro código aos 17 anos, passando pela formação em ADS, até a fundação do Monit360.
+- [Monit360 — IXC + OPA Suite](https://www.monit360.solutions/ixc-opa-suite): Página do produto de Diogo Zura para provedores de internet — integração IXC Provedor + OPA Suite com agentes de IA, atendimento 24h, aviso de massiva, 2ª via automática e relatórios.
 
 ## Sobre IXC Provedor e OPA Suite
 
-IXC Provedor é o sistema de gestão (ERP) usado por provedores de internet para cadastro de clientes, contratos, financeiro, ordens de serviço e controle de rede. OPA Suite é a plataforma de atendimento omnichannel com IA que centraliza WhatsApp e outros canais em uma única fila, com chatbot, automação e relatórios. Diogo Zura implanta e integra os dois sistemas para provedores de internet que querem automatizar até 80% do atendimento repetitivo.
+IXC Provedor é o sistema de gestão (ERP) usado por provedores de internet para cadastro de clientes, contratos, financeiro, ordens de serviço e controle de rede. OPA Suite é a plataforma de atendimento omnichannel que centraliza WhatsApp e outros canais em uma única fila, com chatbot, automação e relatórios.
+
+## Perguntas frequentes
+
+- **Preciso trocar o IXC ou o OPA Suite?** Não. A integração conecta os dois pela API; o que já funciona continua funcionando.
+- **Quanto do atendimento dá para automatizar?** Até 80% em operações com fila majoritariamente repetitiva (segunda via, status de conexão, desbloqueio, dados cadastrais). O percentual real é medido no diagnóstico.
+- **Quanto tempo leva?** Até 2 meses para a implantação completa, com primeiros resultados nas 2 primeiras semanas.
+- **Tem mensalidade?** Não. A implantação é paga uma vez e o software fica no servidor do provedor; os custos recorrentes são apenas os do provedor de IA e das mensagens da Meta.
+- **Atende fora de São Paulo?** Sim, atendimento remoto para provedores de todo o Brasil.

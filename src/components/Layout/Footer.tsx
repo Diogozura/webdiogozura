@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Logo } from '@/src/components/Logo/Logo';
-import { InstagramIcon, LinkedinIcon, MailIcon } from '@/src/components/Icons/Icons';
-import { INSTAGRAM_URL, LINKEDIN_URL } from '@/src/lib/constants';
+import { ChatIcon, InstagramIcon, LinkedinIcon, MailIcon } from '@/src/components/Icons/Icons';
+import { INSTAGRAM_URL, LINKEDIN_URL, WHATSAPP_URL } from '@/src/lib/constants';
 import styles from './Footer.module.css';
 
 export function Footer() {
@@ -12,7 +12,7 @@ export function Footer() {
           <div className={styles.col}>
             <Logo />
             <p style={{ marginTop: 12, maxWidth: 320 }}>
-              Automação de atendimento com IA para provedores de internet e empresas de telecom, além de sites e sistemas sob medida para negócios de todos os tamanhos. Atendo Cotia, São Paulo e região, além de trabalhos 100% remotos para todo o Brasil.
+              Sites para empresas, posicionamento na internet, sistemas sob medida e automação de processos — com especialidade em provedores de internet. Base em Cotia, SP, atendimento remoto para todo o Brasil.
             </p>
           </div>
 
@@ -25,6 +25,9 @@ export function Footer() {
           </nav>
 
           <nav className={styles.links}>
+            <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">
+              <ChatIcon size={16} /> WhatsApp
+            </a>
             <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer">
               <InstagramIcon size={16} /> Instagram
             </a>

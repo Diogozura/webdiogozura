@@ -24,9 +24,19 @@ const TIMELINE = [
     text: 'Me arrisquei na Workana, pegando projetos bem diferentes do escopo tradicional e ampliando minha experiência.',
   },
   {
+    age: 'ADS',
+    title: 'Formação em Análise e Desenvolvimento de Sistemas',
+    text: 'Me formei em Análise e Desenvolvimento de Sistemas (ADS), consolidando a base técnica para desenvolver sites, sistemas e automações para empresas.',
+  },
+  {
+    age: 'Telecom',
+    title: 'Provedores de internet',
+    text: 'Comecei a trabalhar com provedores como a Grajaú Fibra e a VNT Fibra, melhorando fluxos de atendimento, automatizando processos internos e acompanhando resultados da operação.',
+  },
+  {
     age: 'Hoje',
-    title: 'Pronto para ajudar',
-    text: 'Agora estou aqui, pronto para te ajudar e ajudar a sua empresa a crescer com tecnologia.',
+    title: 'Fundador do Monit360',
+    text: 'Fundei o Monit360, complemento para provedores que integra IXC Provedor e OPA Suite com agentes de IA, aviso de massiva e 2ª via automática.',
   },
 ];
 
@@ -34,15 +44,17 @@ export default function Sobre() {
   return (
     <>
       <NextSeo
-        title="Sobre mim — Diogo Zura"
-        description="Conheça a jornada de Diogo Zura na programação, dos 17 anos até hoje. Desenvolvedor em Cotia, São Paulo, com atendimento remoto para todo o Brasil."
+        title="Sobre Diogo Zura — Desenvolvedor, Formado em ADS e Fundador do Monit360"
+        description="Diogo Zura é formado em Análise e Desenvolvimento de Sistemas (ADS), desenvolvedor desde os 17 anos e fundador do Monit360. Desenvolve sites, sistemas e automações para empresas e é especialista em provedores de internet."
         canonical="https://www.diogozura.com/sobre"
       />
 
       <section className={`container ${styles.hero}`}>
-        <h1 className={styles.title}>Sobre mim</h1>
+        <h1 className={styles.title}>Diogo Zura</h1>
         <p className={styles.lead}>
-          Sou o Diogo Zura, desenvolvedor desde os 17 anos. Essa é a minha jornada até aqui.
+          Formado em Análise e Desenvolvimento de Sistemas, desenvolvedor desde os 17 anos e fundador do
+          Monit360. Faço sites, sistemas e automações para empresas, e sou especialista em automação de
+          atendimento para provedores de internet. Essa é a jornada até aqui.
         </p>
       </section>
 

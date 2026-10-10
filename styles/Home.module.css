@@ -80,6 +80,7 @@
   margin-bottom: 16px;
 }
 
+.highlightCard h2,
 .highlightCard h3 {
   font-size: 17px;
   margin-bottom: 8px;
@@ -140,4 +141,82 @@
   .aboutTeaser {
     grid-template-columns: 1.1fr 0.9fr;
   }
+}
+
+.sectionLead {
+  color: var(--text-muted);
+  margin-top: 8px;
+  max-width: 680px;
+}
+
+.cardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--primary);
+}
+
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 820px;
+}
+
+.faqItem {
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+}
+
+.faqItem summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.faqItem p {
+  margin-top: 12px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.finalCta {
+  text-align: center;
+  padding: 64px 32px;
+  border-radius: var(--radius-lg);
+  background: var(--gradient-primary);
+  color: #fff;
+}
+
+.finalCta h2 {
+  font-size: clamp(24px, 4vw, 32px);
+  max-width: 720px;
+  margin: 0 auto 12px;
+}
+
+.finalCta p {
+  opacity: 0.9;
+}
+
+.finalLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.sitesNote {
+  margin-top: 24px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.sitesNote a {
+  color: var(--primary);
+  font-weight: 600;
 }
