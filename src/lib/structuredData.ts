@@ -70,7 +70,7 @@ export const SITE_JSON_LD = {
       priceRange: 'A partir de R$ 200',
       url: SITE_URL,
       email: CONTACT_EMAIL,
-      telephone: '+55 11 99124-9136',
+      telephone: '+55 11 92700-1508',
       taxID: '63.778.205/0001-12',
       image: `${SITE_URL}/hero-link-preview-diogo-zura-v2.png`,
       address: ADDRESS,
