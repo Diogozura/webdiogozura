@@ -1,36 +1,48 @@
-# Diogo Zura
+# Diogo Zura — Tecnologia, IA e Automação para Empresas
 
-> Diogo Zura é desenvolvedor formado em Análise e Desenvolvimento de Sistemas (ADS) e fundador do Monit360. Faz sites para empresas, posicionamento na internet (SEO e GEO), sistemas sob medida e automação de processos. É especialista em automação de atendimento com IA para provedores de internet (ISPs): integra o ERP IXC Provedor à plataforma OPA Suite com agentes de IA no WhatsApp, aviso de massiva e 2ª via automática. Base em Cotia, São Paulo, com atendimento remoto para todo o Brasil.
+> Diogo Zura ajuda empresas a ganhar tempo e economizar com tecnologia: atendimento com IA no WhatsApp, automação de processos, sistemas sob medida, integrações entre sistemas e sites com SEO e GEO. Fundado por Diogo Zura, formado em Análise e Desenvolvimento de Sistemas (ADS) e fundador do Monit360. Atende empresas de todos os setores (saúde, comércio, serviços, construção e indústria, restaurantes, academias, educação e provedores de internet). Base em Cotia, São Paulo, com atendimento remoto para todo o Brasil.
 
-## Serviços
+Contato: somente WhatsApp (mensagens, sem ligações) (11) 92700-1508 · https://wa.me/5511927001508 · contato@diogozura.com · CNPJ 63.778.205/0001-12
 
-- Sites para empresas: institucionais, landing pages e páginas de vendas, a partir de R$ 200.
-- Posicionamento na internet: SEO técnico e de conteúdo, GEO (otimização para buscas com IA como ChatGPT, Gemini e Perplexity), Google Meu Negócio e dados estruturados.
-- Sistemas e automação de processos: sistemas web, dashboards, integrações via API e automação de rotinas internas.
-- Automação de atendimento para provedores de internet: integração IXC Provedor + OPA Suite com IA, via Monit360.
+## O que resolve
 
-## Empresas atendidas
+- Equipe gastando tempo com tarefas repetitivas (copiar dados, montar relatórios, enviar boletos e cobranças).
+- Clientes esperando resposta no WhatsApp fora do horário comercial.
+- Sistemas que não conversam entre si (ERP, CRM, planilhas).
+- Empresa que não aparece no Google nem nas respostas de IAs como ChatGPT, Gemini e Perplexity.
 
-Grajaú Fibra e VNT Fibra (provedores de internet), Mariana Karas — Psicóloga, VK Mármores e Granitos, Juliana Camargo Personal e RX Social.
+## Soluções
 
-Contato: contato@diogozura.com · WhatsApp: +55 11 92700-1508 · LinkedIn: https://www.linkedin.com/in/diogo-s-251bb5192/ · Instagram: https://www.instagram.com/diogo_zra/ · CNPJ 63.778.205/0001-12
+- Atendimento com IA: assistente de IA no WhatsApp que responde clientes 24h, agenda horários, envia orçamentos e boletos e passa para a equipe quando precisa.
+- Automação de processos: planilhas e relatórios automáticos, avisos e cobranças sem esforço, menos erro humano.
+- Sistemas e integrações: sistemas sob medida, integração entre ERP, CRM e planilhas via API, painéis com os números do negócio.
+- Sites e presença no Google: sites e landing pages, Google Meu Negócio, SEO e GEO.
+- Também para provedores de internet: atendimento com IA integrado ao IXC Provedor e ao OPA Suite, aviso de massiva e 2ª via automática, via Monit360.
+
+## Como funciona
+
+1. Conversa: a empresa conta onde perde tempo.
+2. Plano: recebe o que dá para automatizar e quanto economiza.
+3. Implantação: a solução é implantada e o resultado é acompanhado. Projetos completos levam até 2 meses, com primeiros resultados nas primeiras semanas.
+
+A automação se conecta aos sistemas que a empresa já usa; não é preciso trocar nada.
+
+## Clientes
+
+Mariana Karas — Psicóloga (saúde), VK Mármores e Granitos (comércio e indústria), Juliana Camargo Personal (fitness), RX Social (marketing), Grajaú Fibra e VNT Fibra (provedores de internet).
 
 ## Páginas
 
-- [Início](https://www.diogozura.com/): Visão geral dos serviços, empresas atendidas, prévias dos sites desenvolvidos e perguntas frequentes.
-- [Serviços](https://www.diogozura.com/servicos): Sites para empresas, SEO e GEO, sistemas sob medida, automação de processos e automação para provedores de internet.
-- [Portfólio](https://www.diogozura.com/portfolio): Projetos com os provedores de internet Grajaú Fibra e VNT Fibra, além de sites institucionais.
-- [Sobre](https://www.diogozura.com/sobre): Trajetória de Diogo Zura, do primeiro código aos 17 anos, passando pela formação em ADS, até a fundação do Monit360.
-- [Monit360 — IXC + OPA Suite](https://www.monit360.solutions/ixc-opa-suite): Página do produto de Diogo Zura para provedores de internet — integração IXC Provedor + OPA Suite com agentes de IA, atendimento 24h, aviso de massiva, 2ª via automática e relatórios.
-
-## Sobre IXC Provedor e OPA Suite
-
-IXC Provedor é o sistema de gestão (ERP) usado por provedores de internet para cadastro de clientes, contratos, financeiro, ordens de serviço e controle de rede. OPA Suite é a plataforma de atendimento omnichannel que centraliza WhatsApp e outros canais em uma única fila, com chatbot, automação e relatórios.
+- [Início](https://www.diogozura.com/): Visão geral, benefícios, setores atendidos, como funciona, sites no ar, clientes e perguntas frequentes.
+- [Soluções](https://www.diogozura.com/servicos): Atendimento com IA, automação de processos, sistemas e integrações, sites e presença no Google.
+- [Clientes](https://www.diogozura.com/portfolio): Sites de clientes no ar e projetos de automação e IA.
+- [Sobre](https://www.diogozura.com/sobre): Trajetória de Diogo Zura até a fundação do Monit360.
+- [Monit360 — IXC + OPA Suite](https://www.monit360.solutions/ixc-opa-suite): Produto para provedores de internet.
 
 ## Perguntas frequentes
 
-- **Preciso trocar o IXC ou o OPA Suite?** Não. A integração conecta os dois pela API; o que já funciona continua funcionando.
-- **Quanto do atendimento dá para automatizar?** Até 80% em operações com fila majoritariamente repetitiva (segunda via, status de conexão, desbloqueio, dados cadastrais). O percentual real é medido no diagnóstico.
-- **Quanto tempo leva?** Até 2 meses para a implantação completa, com primeiros resultados nas 2 primeiras semanas.
-- **Tem mensalidade?** Não. A implantação é paga uma vez e o software fica no servidor do provedor; os custos recorrentes são apenas os do provedor de IA e das mensagens da Meta.
-- **Atende fora de São Paulo?** Sim, atendimento remoto para provedores de todo o Brasil.
+- **Como a tecnologia ajuda a empresa a economizar?** Tirando da equipe o trabalho repetitivo, que passa a acontecer sozinho com IA e automação.
+- **Preciso trocar os sistemas que já uso?** Não. A automação se conecta ao que a empresa já usa.
+- **Serve para empresa pequena?** Sim. O projeto começa pelo que mais toma tempo e cresce conforme o resultado aparece.
+- **Quanto custa?** Depende do que vai ser automatizado; o valor sai no plano depois da primeira conversa.
+- **Atende fora de São Paulo?** Sim, atendimento remoto para todo o Brasil.

@@ -1,46 +1,35 @@
 export type ServiceItem = {
   id: string;
   title: string;
-  priceFrom?: string;
-  description: string;
+  /** Uma frase curta, para cartões e listas. */
+  short: string;
+  /** Exemplos práticos do que é entregue. */
   features: string[];
-  href?: string;
-  hrefLabel?: string;
 };
 
 export const serviceItems: ServiceItem[] = [
   {
-    id: 'sites',
-    title: 'Sites para empresas',
-    priceFrom: 'a partir de R$ 200',
-    description: 'Sites institucionais, landing pages e páginas de vendas rápidos, responsivos e prontos para transformar visitas em clientes.',
-    features: ['Design responsivo', 'Carregamento rápido', 'Botão de WhatsApp e formulários', 'Entrega rápida'],
-    href: '/portfolio',
-    hrefLabel: 'Ver sites que desenvolvi',
+    id: 'ia',
+    title: 'Atendimento com IA',
+    short: 'Um assistente de IA no WhatsApp que responde seus clientes 24h.',
+    features: ['Responde dúvidas na hora', 'Agenda horários, envia orçamentos e boletos', 'Passa para sua equipe quando precisa'],
   },
   {
-    id: 'posicionamento',
-    title: 'Posicionamento na internet (SEO e GEO)',
-    description: 'Sua empresa encontrada no Google, no Google Maps e nas respostas de IAs como ChatGPT, Gemini e Perplexity.',
-    features: ['SEO técnico e de conteúdo', 'GEO: otimização para buscas com IA', 'Google Meu Negócio', 'Dados estruturados (schema.org)'],
+    id: 'automacao',
+    title: 'Automação de processos',
+    short: 'Tarefas repetitivas feitas sozinhas, sem ninguém copiar e colar.',
+    features: ['Planilhas e relatórios automáticos', 'Avisos e cobranças sem esforço', 'Menos erro humano'],
   },
   {
     id: 'sistemas',
-    title: 'Sistemas e automação de processos',
-    description: 'Sistemas web, dashboards, integrações entre sistemas e automações que eliminam trabalho manual e repetitivo da sua equipe.',
-    features: ['Levantamento de requisitos', 'Integrações via API', 'Automação de rotinas internas', 'Suporte pós-entrega'],
+    title: 'Sistemas e integrações',
+    short: 'Seus sistemas conversando entre si e os números num painel só.',
+    features: ['Sistemas sob medida', 'Integração entre ERP, CRM e planilhas', 'Painéis com os números do negócio'],
   },
   {
-    id: 'telecom',
-    title: 'Automação de atendimento para provedores de internet',
-    description: 'Integração do IXC Provedor com o OPA Suite e agentes de IA: o atendimento repetitivo do provedor resolvido sem operador, 24h por dia.',
-    features: [
-      'Integração IXC Provedor + OPA Suite',
-      'Atendimento 24h com IA no WhatsApp',
-      'Aviso de massiva e 2ª via automática',
-      'Sem mensalidade',
-    ],
-    href: 'https://www.monit360.solutions/ixc-opa-suite',
-    hrefLabel: 'Ver implantação IXC + OPA Suite',
+    id: 'sites',
+    title: 'Sites e presença no Google',
+    short: 'Site rápido e sua empresa encontrada no Google e nas IAs.',
+    features: ['Sites e landing pages', 'Google Meu Negócio', 'SEO e GEO (ChatGPT, Gemini, Perplexity)'],
   },
 ];

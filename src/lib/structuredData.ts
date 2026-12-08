@@ -1,9 +1,12 @@
+import { serviceItems } from '@/src/data/services';
 import {
   CONTACT_EMAIL,
   INSTAGRAM_URL,
   LINKEDIN_URL,
   MONIT360_URL,
+  PHONE_DISPLAY,
   SITE_URL,
+  WHATSAPP_URL,
 } from '@/src/lib/constants';
 
 export const PERSON_ID = `${SITE_URL}/#diogo-zura`;
@@ -28,7 +31,7 @@ export const SITE_JSON_LD = {
       name: 'Diogo Zura',
       url: SITE_URL,
       image: `${SITE_URL}/hero-link-preview-diogo-zura-v2.png`,
-      jobTitle: 'Desenvolvedor de sites e sistemas, especialista em automação para provedores de internet',
+      jobTitle: 'Fundador e especialista em IA e automação para empresas',
       hasCredential: {
         '@type': 'EducationalOccupationalCredential',
         credentialCategory: 'degree',
@@ -38,11 +41,14 @@ export const SITE_JSON_LD = {
       address: ADDRESS,
       worksFor: { '@id': MONIT360_ID },
       knowsAbout: [
-        'Desenvolvimento de sites',
+        'Inteligência artificial para empresas',
+        'Agentes de IA no WhatsApp',
+        'Automação de processos',
+        'Integração de sistemas via API',
         'Desenvolvimento de sistemas',
+        'Desenvolvimento de sites',
         'SEO',
         'GEO (Generative Engine Optimization)',
-        'Automação de processos',
         'Automação de atendimento',
         'Provedores de internet (ISP)',
         'IXC Provedor',
@@ -64,18 +70,37 @@ export const SITE_JSON_LD = {
     {
       '@type': 'ProfessionalService',
       '@id': BUSINESS_ID,
-      name: 'Diogo Zura — Sites, Sistemas e Automação para Empresas',
+      name: 'Diogo Zura — Tecnologia, IA e Automação para Empresas',
+      alternateName: 'Diogo Zura',
       description:
-        'Sites para empresas, posicionamento na internet (SEO e GEO), sistemas sob medida, automação de processos e automação de atendimento com IA para provedores de internet (IXC Provedor + OPA Suite).',
-      priceRange: 'A partir de R$ 200',
+        'Tecnologia para empresas ganharem tempo e economizarem: atendimento com IA no WhatsApp, automação de processos, sistemas sob medida, integrações entre sistemas e sites com SEO e GEO. Atende empresas de todos os setores, como saúde, comércio, serviços, indústria e provedores de internet.',
+      slogan: 'Sua empresa trabalhando menos e economizando mais',
       url: SITE_URL,
       email: CONTACT_EMAIL,
-      telephone: '+55 11 92700-1508',
+      contactPoint: {
+        '@type': 'ContactPoint',
+        name: 'WhatsApp',
+        description: `Atendimento somente por mensagem no WhatsApp: ${PHONE_DISPLAY}`,
+        email: CONTACT_EMAIL,
+        contactType: 'sales',
+        areaServed: 'BR',
+        availableLanguage: 'Portuguese',
+        url: WHATSAPP_URL,
+      },
       taxID: '63.778.205/0001-12',
       image: `${SITE_URL}/hero-link-preview-diogo-zura-v2.png`,
       address: ADDRESS,
       geo: { '@type': 'GeoCoordinates', latitude: -23.6034, longitude: -46.9187 },
       areaServed: { '@type': 'Country', name: 'Brasil' },
+      knowsAbout: ['Inteligência artificial', 'Automação de processos', 'Atendimento com IA no WhatsApp', 'Integração de sistemas', 'Sistemas sob medida', 'Sites', 'SEO', 'GEO'],
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Soluções de tecnologia para empresas',
+        itemListElement: serviceItems.map((service) => ({
+          '@type': 'Offer',
+          itemOffered: { '@type': 'Service', name: service.title, description: service.short, url: `${SITE_URL}/servicos#${service.id}` },
+        })),
+      },
       founder: { '@id': PERSON_ID },
       sameAs: [LINKEDIN_URL, INSTAGRAM_URL, MONIT360_URL],
     },

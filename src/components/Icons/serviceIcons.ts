@@ -1,8 +1,10 @@
-import { BoltIcon, ChartBarIcon, GlobeIcon, SignalIcon } from './Icons';
+import { BoltIcon, ChartBarIcon, FlowIcon, GlobeIcon, RobotIcon, SignalIcon } from './Icons';
 
 export const SERVICE_ICONS: Record<string, typeof GlobeIcon> = {
+  ia: RobotIcon,
+  automacao: FlowIcon,
+  sistemas: ChartBarIcon,
   sites: GlobeIcon,
-  telecom: SignalIcon,
-  posicionamento: ChartBarIcon,
-  sistemas: BoltIcon,
+  provedores: SignalIcon,
+  bolt: BoltIcon,
 };

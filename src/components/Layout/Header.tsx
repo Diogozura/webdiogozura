@@ -3,15 +3,15 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { Logo } from '@/src/components/Logo/Logo';
 import { Customizer } from '@/src/components/Customizer/Customizer';
+import { WhatsAppIcon } from '@/src/components/Icons/Icons';
+import { PHONE_DISPLAY, WHATSAPP_URL } from '@/src/lib/constants';
 import styles from './Header.module.css';
 
 const LINKS = [
   { href: '/', label: 'Início' },
-  { href: 'https://www.monit360.solutions/ixc-opa-suite', label: 'IXC + OPA Suite' },
-  { href: '/servicos', label: 'Serviços' },
-  { href: '/portfolio', label: 'Portfólio' },
+  { href: '/servicos', label: 'Soluções' },
+  { href: '/portfolio', label: 'Clientes' },
   { href: '/sobre', label: 'Sobre' },
-  // { href: '/consultoria', label: 'Consultoria' },
 ];
 
 export function Header() {
@@ -22,7 +22,7 @@ export function Header() {
     <header className={styles.header}>
       <div className="container">
         <div className={styles.bar}>
-          <Link href="/" onClick={() => setOpen(false)}>
+          <Link href="/" onClick={() => setOpen(false)} aria-label="Diogo Zura — página inicial">
             <Logo />
           </Link>
 
@@ -39,7 +39,13 @@ export function Header() {
           </nav>
 
           <div className={styles.actions}>
-            <Customizer />
+            <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className={styles.phone}>
+              <WhatsAppIcon size={18} />
+              <span>{PHONE_DISPLAY}</span>
+            </a>
+            <span className={styles.customizer}>
+              <Customizer />
+            </span>
             <button
               type="button"
               className={styles.menuButton}
@@ -58,6 +64,9 @@ export function Header() {
               {link.label}
             </Link>
           ))}
+          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className={styles.mobileCall}>
+            <WhatsAppIcon size={16} /> WhatsApp: {PHONE_DISPLAY}
+          </a>
         </div>
       </div>
     </header>

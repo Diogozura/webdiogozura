@@ -1,5 +1,6 @@
 import { NextSeo } from 'next-seo';
 import { Reveal } from '@/src/components/Reveal/Reveal';
+import { ContactCta } from '@/src/components/ContactCta/ContactCta';
 import styles from '@/styles/Sobre.module.css';
 
 const TIMELINE = [
@@ -34,9 +35,14 @@ const TIMELINE = [
     text: 'Comecei a trabalhar com provedores como a Grajaú Fibra e a VNT Fibra, melhorando fluxos de atendimento, automatizando processos internos e acompanhando resultados da operação.',
   },
   {
-    age: 'Hoje',
+    age: 'Monit360',
     title: 'Fundador do Monit360',
     text: 'Fundei o Monit360, complemento para provedores que integra IXC Provedor e OPA Suite com agentes de IA, aviso de massiva e 2ª via automática.',
+  },
+  {
+    age: 'Hoje',
+    title: 'Tecnologia para empresas de todos os setores',
+    text: 'Levo o que aprendi com IA e automação para empresas de saúde, comércio, serviços, indústria e outros setores, para que elas ganhem tempo e economizem.',
   },
 ];
 
@@ -44,17 +50,17 @@ export default function Sobre() {
   return (
     <>
       <NextSeo
-        title="Sobre Diogo Zura — Desenvolvedor, Formado em ADS e Fundador do Monit360"
-        description="Diogo Zura é formado em Análise e Desenvolvimento de Sistemas (ADS), desenvolvedor desde os 17 anos e fundador do Monit360. Desenvolve sites, sistemas e automações para empresas e é especialista em provedores de internet."
+        title="Sobre — Diogo Zura, Tecnologia, IA e Automação para Empresas"
+        description="Diogo Zura, formado em Análise e Desenvolvimento de Sistemas e fundador do Monit360, ajuda empresas a ganhar tempo e economizar com IA, automação e sistemas."
         canonical="https://www.diogozura.com/sobre"
+        openGraph={{ url: 'https://www.diogozura.com/sobre' }}
       />
 
       <section className={`container ${styles.hero}`}>
         <h1 className={styles.title}>Diogo Zura</h1>
         <p className={styles.lead}>
-          Formado em Análise e Desenvolvimento de Sistemas, desenvolvedor desde os 17 anos e fundador do
-          Monit360. Faço sites, sistemas e automações para empresas, e sou especialista em automação de
-          atendimento para provedores de internet. Essa é a jornada até aqui.
+          Ajudo empresas a trabalhar menos e economizar mais com tecnologia. Formado em Análise e
+          Desenvolvimento de Sistemas, desenvolvedor desde os 17 anos e fundador do Monit360.
         </p>
       </section>
 
@@ -71,6 +77,7 @@ export default function Sobre() {
           ))}
         </div>
       </section>
+      <ContactCta />
     </>
   );
 }

@@ -1,0 +1,43 @@
+.float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 150;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 14px 34px -10px rgba(37, 211, 102, 0.8);
+  transition: transform 0.15s ease;
+}
+
+.float:hover {
+  transform: translateY(-2px) scale(1.02);
+}
+
+.label {
+  display: none;
+  flex-direction: column;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.1;
+  padding-right: 8px;
+}
+
+.label small {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+@media (min-width: 720px) {
+  .label {
+    display: flex;
+  }
+  .float {
+    padding: 12px 16px 12px 14px;
+  }
+}

@@ -1,33 +1,46 @@
 .footer {
   border-top: 1px solid var(--border);
-  padding: 48px 0;
-  margin-top: 64px;
+  padding: 56px 0 96px;
+  background: var(--bg-alt);
 }
 
 .row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-  justify-content: space-between;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 760px) {
+  .row {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
 }
 
 .col p {
   color: var(--text-muted);
   font-size: 14px;
-  line-height: 1.7;
+  line-height: 1.6;
+  margin-top: 12px;
+  max-width: 320px;
 }
 
 .links {
   display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.links strong {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text);
 }
 
 .links a {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   color: var(--text-muted);
   font-size: 14px;
   font-weight: 500;
@@ -37,8 +50,23 @@
   color: var(--primary);
 }
 
+.links .phoneBig {
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.links .phoneBig svg {
+  color: #25d366;
+}
+
+.social {
+  display: flex;
+  gap: 14px;
+}
+
 .bottom {
-  margin-top: 32px;
+  margin-top: 40px;
   padding-top: 24px;
   border-top: 1px solid var(--border);
   color: var(--text-muted);

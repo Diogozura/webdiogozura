@@ -1,0 +1,32 @@
+.box {
+  text-align: center;
+  padding: 56px 28px;
+  border-radius: var(--radius-lg);
+  background: var(--gradient-primary);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.box h2 {
+  font-size: clamp(24px, 4vw, 34px);
+}
+
+.phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(30px, 5.5vw, 46px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.call {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  opacity: 0.9;
+}

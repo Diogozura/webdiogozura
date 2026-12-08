@@ -25,27 +25,28 @@ export default function App({ Component, pageProps }: AppProps) {
     <>
       <DefaultSeo
         titleTemplate="%s"
-        defaultTitle="Diogo Zura — Sites, Sistemas e Automação para Empresas"
-        description="Sites para empresas, posicionamento no Google e nas IAs (SEO e GEO), sistemas sob medida e automação de processos. Especialista em automação de atendimento com IA para provedores de internet."
+        defaultTitle="Diogo Zura — Tecnologia, IA e Automação para Empresas"
+        description="IA, automação e sistemas para sua empresa ganhar tempo e economizar. Atendimento com IA no WhatsApp, automação de processos, integrações e sites."
         openGraph={{
           type: 'website',
           url: 'https://www.diogozura.com',
-          title: 'Diogo Zura — Sites, Sistemas e Automação para Empresas',
-          description: 'Sites para empresas, posicionamento no Google e nas IAs (SEO e GEO), sistemas sob medida e automação de processos. Especialista em automação de atendimento com IA para provedores de internet.',
+          title: 'Diogo Zura — Tecnologia, IA e Automação para Empresas',
+          description: 'IA, automação e sistemas para sua empresa ganhar tempo e economizar. Atendimento com IA no WhatsApp, automação de processos, integrações e sites.',
           locale: 'pt_BR',
           images: [
             {
               url: 'https://www.diogozura.com/hero-link-preview-diogo-zura-v2.png',
-              alt: 'Diogo Zura — Sites, sistemas e automação para empresas',
+              alt: 'Diogo Zura — Tecnologia, IA e automação para empresas',
             },
           ],
         }}
       />
 
       <Head>
-        <link rel="icon" href="/favicon.ico" />
-        <link rel="icon" type="image/png" href="/logo-simbolo-diogo-zura.png" />
-        <link rel="apple-touch-icon" href="/logo-simbolo-diogo-zura.png" />
+        <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+        <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+        <meta name="theme-color" content="#0b0a14" />
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="author" content="Diogo Zura" />
