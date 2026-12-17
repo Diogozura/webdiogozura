@@ -1,48 +1,54 @@
+import Image from 'next/image';
 import { NextSeo } from 'next-seo';
-import { Reveal } from '@/src/components/Reveal/Reveal';
 import { ContactCta } from '@/src/components/ContactCta/ContactCta';
+import { SITE_URL } from '@/src/lib/constants';
 import styles from '@/styles/Sobre.module.css';
 
-const TIMELINE = [
+const PAGE_URL = `${SITE_URL}/sobre`;
+const TITLE = 'Quem é Diogo Zura, desenvolvedor em Cotia, SP';
+const DESCRIPTION =
+  'Desenvolvedor desde os 17 anos, formado em Análise e Desenvolvimento de Sistemas e fundador do Monit360. Cuido da tecnologia de empresas de vários setores.';
+
+const TRAJETORIA = [
   {
-    age: '17',
-    title: 'Início na escola',
-    text: 'Comecei a desenvolver e passei a fazer parte da equipe de tecnologia da escola, ajudando em diversos projetos no ensino médio.',
+    marco: '17 anos',
+    titulo: 'Equipe de tecnologia da escola',
+    texto: 'Comecei a desenvolver no ensino médio, ajudando em projetos da escola.',
   },
   {
-    age: '18',
-    title: 'Primeiro projeto de empresa',
-    text: 'Tive meu primeiro contato com um projeto real de empresa, saindo dos projetos de estudo para o mercado.',
+    marco: '18 anos',
+    titulo: 'Primeiro projeto de empresa',
+    texto: 'Saí dos projetos de estudo e trabalhei em um projeto real, com prazo e cliente.',
   },
   {
-    age: '19-20',
-    title: 'Estágio em RH',
-    text: 'Trabalhei como estagiário em uma empresa de RH, ganhando experiência além do TI e uma visão mais ampla de negócio.',
+    marco: '19 a 20 anos',
+    titulo: 'Estágio em RH',
+    texto: 'Aprendi como uma empresa funciona fora da TI, e onde a rotina trava.',
   },
   {
-    age: '20+',
-    title: 'Freelas na Workana',
-    text: 'Me arrisquei na Workana, pegando projetos bem diferentes do escopo tradicional e ampliando minha experiência.',
+    marco: 'Depois dos 20',
+    titulo: 'Projetos independentes',
+    texto: 'Atendi pela Workana clientes com necessidades bem diferentes entre si.',
   },
   {
-    age: 'ADS',
-    title: 'Formação em Análise e Desenvolvimento de Sistemas',
-    text: 'Me formei em Análise e Desenvolvimento de Sistemas (ADS), consolidando a base técnica para desenvolver sites, sistemas e automações para empresas.',
+    marco: 'Formação',
+    titulo: 'Análise e Desenvolvimento de Sistemas',
+    texto: 'A graduação deu a base técnica para desenvolver sites, sistemas e automações.',
   },
   {
-    age: 'Telecom',
-    title: 'Provedores de internet',
-    text: 'Comecei a trabalhar com provedores como a Grajaú Fibra e a VNT Fibra, melhorando fluxos de atendimento, automatizando processos internos e acompanhando resultados da operação.',
+    marco: 'Telecom',
+    titulo: 'Grajaú Fibra e VNT Fibra',
+    texto: 'Melhorei fluxos de atendimento, automatizei processos internos e acompanhei os resultados da operação.',
   },
   {
-    age: 'Monit360',
-    title: 'Fundador do Monit360',
-    text: 'Fundei o Monit360, complemento para provedores que integra IXC Provedor e OPA Suite com agentes de IA, aviso de massiva e 2ª via automática.',
+    marco: 'Monit360',
+    titulo: 'Fundador',
+    texto: 'Complemento para provedores que integra IXC Provedor e OPA Suite com agentes de IA, aviso de massiva e segunda via automática.',
   },
   {
-    age: 'Hoje',
-    title: 'Tecnologia para empresas de todos os setores',
-    text: 'Levo o que aprendi com IA e automação para empresas de saúde, comércio, serviços, indústria e outros setores, para que elas ganhem tempo e economizem.',
+    marco: 'Hoje',
+    titulo: 'Tecnologia para empresas de vários setores',
+    texto: 'Levo o que aprendi com automação e IA para empresas de saúde, comércio, serviços e indústria.',
   },
 ];
 
@@ -50,33 +56,49 @@ export default function Sobre() {
   return (
     <>
       <NextSeo
-        title="Sobre — Diogo Zura, Tecnologia, IA e Automação para Empresas"
-        description="Diogo Zura, formado em Análise e Desenvolvimento de Sistemas e fundador do Monit360, ajuda empresas a ganhar tempo e economizar com IA, automação e sistemas."
-        canonical="https://www.diogozura.com/sobre"
-        openGraph={{ url: 'https://www.diogozura.com/sobre' }}
+        title={TITLE}
+        description={DESCRIPTION}
+        canonical={PAGE_URL}
+        openGraph={{ url: PAGE_URL, title: TITLE, description: DESCRIPTION }}
       />
 
-      <section className={`container ${styles.hero}`}>
-        <h1 className={styles.title}>Diogo Zura</h1>
-        <p className={styles.lead}>
-          Ajudo empresas a trabalhar menos e economizar mais com tecnologia. Formado em Análise e
-          Desenvolvimento de Sistemas, desenvolvedor desde os 17 anos e fundador do Monit360.
-        </p>
+      <section className={`container ${styles.topo}`}>
+        <div className={styles.texto}>
+          <h1 className="tituloPagina">Diogo Zura</h1>
+          <p className="lead">
+            Cuido da tecnologia de empresas que não têm equipe de TI. Aproveito os sistemas que elas já usam, ligo um ao
+            outro e automatizo o que é repetido.
+          </p>
+          <p className="lead">
+            Trabalho de Cotia, SP, para empresas de todo o Brasil. Quem conversa com você é quem faz o trabalho.
+          </p>
+        </div>
+        <Image
+          src="/diogo-zura.jpg"
+          alt="Diogo Zura"
+          width={960}
+          height={1200}
+          priority
+          sizes="(max-width: 760px) 100vw, 420px"
+          className={styles.foto}
+        />
       </section>
 
-      <section className="container section">
-        <div className={styles.timeline}>
-          {TIMELINE.map((item, i) => (
-            <Reveal key={item.age} className={styles.item} delay={i * 70}>
-              <span className={styles.age}>{item.age}</span>
-              <div>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </div>
-            </Reveal>
+      <section className={`container section ${styles.trajetoria}`}>
+        <h2 className="tituloSecao">Trajetória</h2>
+        <dl>
+          {TRAJETORIA.map((item) => (
+            <div key={item.marco}>
+              <dt>{item.marco}</dt>
+              <dd>
+                <h3>{item.titulo}</h3>
+                <p>{item.texto}</p>
+              </dd>
+            </div>
           ))}
-        </div>
+        </dl>
       </section>
+
       <ContactCta />
     </>
   );

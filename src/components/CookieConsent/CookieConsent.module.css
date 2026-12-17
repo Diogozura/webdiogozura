@@ -1,65 +1,52 @@
 .banner {
   position: fixed;
-  left: 20px;
-  right: 20px;
-  bottom: 20px;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
   z-index: 200;
-  max-width: 640px;
+  max-width: 720px;
   margin: 0 auto;
-  padding: 20px 24px;
-  border-radius: var(--radius-md);
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
-  backdrop-filter: blur(8px);
+  padding: 18px 20px;
+  border-radius: var(--canto);
+  background: var(--branco);
+  border: 2px solid var(--tinta);
   display: flex;
-  flex-direction: column;
-  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
 }
 
 .banner p {
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--text-muted);
+  flex: 1 1 320px;
+  font-size: 16px;
+  line-height: 1.45;
 }
 
 .banner a {
-  color: var(--primary);
-  font-weight: 600;
+  color: var(--indigo);
   text-decoration: underline;
 }
 
 .actions {
   display: flex;
-  gap: 12px;
-  justify-content: flex-end;
+  gap: 10px;
 }
 
 .actions button {
-  padding: 10px 20px;
-  border-radius: 999px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: var(--canto);
+  border: 2px solid var(--indigo);
   font-weight: 600;
-  font-size: 14px;
-  border: none;
+  font-size: 16px;
 }
 
 .reject {
-  background: transparent;
-  color: var(--text);
-  border: 1px solid var(--border) !important;
+  background: var(--branco);
+  color: var(--indigo);
 }
 
 .accept {
-  background: var(--gradient-primary);
-  color: #fff;
-}
-
-@media (max-width: 480px) {
-  .actions {
-    flex-direction: column-reverse;
-  }
-  .actions button {
-    width: 100%;
-    justify-content: center;
-  }
+  background: var(--indigo);
+  color: var(--branco);
 }

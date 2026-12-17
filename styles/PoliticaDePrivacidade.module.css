@@ -1,7 +1,6 @@
 .hero {
   padding-top: 72px;
   padding-bottom: 24px;
-  text-align: center;
 }
 
 @media (max-width: 640px) {
@@ -11,6 +10,7 @@
 }
 
 .title {
+  font-family: var(--fonte-titulo);
   font-size: clamp(32px, 5vw, 48px);
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -18,24 +18,22 @@
 
 .lead {
   max-width: 680px;
-  margin: 20px auto 0;
-  color: var(--text-muted);
+  margin: 20px 0 0;
   font-size: 18px;
   line-height: 1.7;
 }
 
 .updated {
   margin-top: 12px;
-  font-size: 13px;
-  color: var(--text-muted);
+  font-size: 16px;
 }
 
 .content {
   max-width: 760px;
-  margin: 0 auto;
-  display: flex;
+    display: flex;
   flex-direction: column;
   gap: 40px;
+  padding-bottom: 96px;
 }
 
 .block h2 {
@@ -45,16 +43,14 @@
 }
 
 .block p {
-  color: var(--text-muted);
   line-height: 1.75;
-  font-size: 15px;
+  font-size: 18px;
   margin-bottom: 12px;
 }
 
 .block ul {
-  color: var(--text-muted);
   line-height: 1.75;
-  font-size: 15px;
+  font-size: 18px;
   padding-left: 20px;
   display: flex;
   flex-direction: column;

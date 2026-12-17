@@ -5,7 +5,6 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/in/diogo-s-251bb5192/';
 
 export const YASMIN_INSTAGRAM_URL = 'https://www.instagram.com/ysxmni/';
 
-export const PHONE_DISPLAY = '';
 export const WHATSAPP_URL = `https://wa.me/5511927001508?text=${encodeURIComponent(
   'Olá! Vim pelo site e quero saber como a tecnologia pode ajudar minha empresa.'
 )}`;

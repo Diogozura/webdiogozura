@@ -1,43 +1,18 @@
-.hero {
-  padding-top: 72px;
-  padding-bottom: 24px;
-  text-align: center;
+.topo {
+  padding-top: clamp(24px, 4vw, 56px);
 }
 
-@media (max-width: 640px) {
-  .hero {
-    padding-top: 48px;
-  }
+.topo h1 {
+  margin-bottom: 20px;
 }
 
-.title {
-  font-size: clamp(32px, 5vw, 48px);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-}
-
-.lead {
-  max-width: 620px;
-  margin: 20px auto 0;
-  color: var(--text-muted);
-  font-size: 18px;
-  line-height: 1.7;
-}
-
-.groupTitle {
-  font-size: clamp(22px, 3.5vw, 28px);
-  font-weight: 800;
-  margin-bottom: 8px;
-}
-
-.groupLead {
-  color: var(--text-muted);
-  font-size: 15px;
-  margin-bottom: 24px;
+.grupo {
+  padding-top: clamp(56px, 6vw, 80px);
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
+  gap: 44px 40px;
+  margin-top: 28px;
 }

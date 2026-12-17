@@ -5,14 +5,14 @@ export type FaqItem = {
 
 export const homeFaq: FaqItem[] = [
   {
-    question: 'Como a tecnologia ajuda minha empresa a economizar?',
-    answer:
-      'Tirando da sua equipe o trabalho repetitivo: responder sempre as mesmas perguntas, copiar dados entre sistemas, montar relatórios, enviar boletos e cobranças. Com IA e automação isso acontece sozinho, e sua equipe usa o tempo no que dá resultado.',
-  },
-  {
     question: 'Preciso trocar os sistemas que já uso?',
     answer:
       'Não. A automação se conecta aos sistemas que sua empresa já usa (ERP, CRM, planilhas, WhatsApp) e preenche o que falta.',
+  },
+  {
+    question: 'Como a tecnologia ajuda minha empresa a economizar?',
+    answer:
+      'Tirando da sua equipe o trabalho repetitivo: responder sempre as mesmas perguntas, copiar dados entre sistemas, montar relatórios, enviar boletos e cobranças. Com IA e automação isso acontece sozinho, e sua equipe usa o tempo no que dá resultado.',
   },
   {
     question: 'Minha empresa é pequena. Serve para mim?',
@@ -27,10 +27,10 @@ export const homeFaq: FaqItem[] = [
   {
     question: 'Quanto custa?',
     answer:
-      'Depende do que vai ser automatizado. Depois da primeira conversa você recebe um plano com o que dá para fazer e o valor.',
+      'Depende do que vai ser automatizado. Depois da primeira conversa você recebe um plano com o que dá para fazer, o prazo e o valor.',
   },
   {
-    question: 'Atendem fora de São Paulo?',
+    question: 'Atende fora de São Paulo?',
     answer: 'Sim. A base é em Cotia, SP, e o atendimento é remoto para empresas de todo o Brasil.',
   },
 ];

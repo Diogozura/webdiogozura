@@ -1,6 +1,6 @@
 .page {
   /* Paleta feliz, só nesta página */
-  --primary: #fbbf24;
+  --primary: #a34a06;
   --secondary: #fb7185;
 }
 
@@ -209,6 +209,7 @@
   background: var(--gradient-primary);
   color: #fff;
   margin-top: 64px;
+  margin-bottom: 96px;
 }
 
 .finalCta h2 {

@@ -1,6 +1,6 @@
-# Diogo Zura — Tecnologia, IA e Automação para Empresas
+# Diogo Zura: TI, automação e IA para empresas
 
-> Diogo Zura ajuda empresas a ganhar tempo e economizar com tecnologia: atendimento com IA no WhatsApp, automação de processos, sistemas sob medida, integrações entre sistemas e sites com SEO e GEO. Fundado por Diogo Zura, formado em Análise e Desenvolvimento de Sistemas (ADS) e fundador do Monit360. Atende empresas de todos os setores (saúde, comércio, serviços, construção e indústria, restaurantes, academias, educação e provedores de internet). Base em Cotia, São Paulo, com atendimento remoto para todo o Brasil.
+> Diogo Zura resolve a TI de empresas que não têm equipe própria, aproveitando os sistemas que elas já usam: atendimento com IA no WhatsApp, automação de processos, sistemas sob medida, integrações entre sistemas e sites com SEO e GEO. Fundado por Diogo Zura, formado em Análise e Desenvolvimento de Sistemas (ADS) e fundador do Monit360. Atende empresas de todos os setores (saúde, comércio, serviços, construção e indústria, restaurantes, academias, educação e provedores de internet). Base em Cotia, São Paulo, com atendimento remoto para todo o Brasil.
 
 Contato: somente WhatsApp (mensagens, sem ligações) (11) 92700-1508 · https://wa.me/5511927001508 · contato@diogozura.com · CNPJ 63.778.205/0001-12
 
@@ -35,6 +35,9 @@ Mariana Karas — Psicóloga (saúde), VK Mármores e Granitos (comércio e ind�
 
 - [Início](https://www.diogozura.com/): Visão geral, benefícios, setores atendidos, como funciona, sites no ar, clientes e perguntas frequentes.
 - [Soluções](https://www.diogozura.com/servicos): Atendimento com IA, automação de processos, sistemas e integrações, sites e presença no Google.
+- [TI para empresas em Cotia](https://www.diogozura.com/solucoes/ti-para-empresas-em-cotia): Para empresas sem equipe de TI.
+- [Integração de WhatsApp com ERP](https://www.diogozura.com/solucoes/integracao-whatsapp-com-erp): Consulta de pedido, segunda via, preço e estoque pelo WhatsApp.
+- [Automação para clínicas](https://www.diogozura.com/solucoes/automacao-para-clinicas): Agendamento, lembrete e dúvidas administrativas.
 - [Clientes](https://www.diogozura.com/portfolio): Sites de clientes no ar e projetos de automação e IA.
 - [Sobre](https://www.diogozura.com/sobre): Trajetória de Diogo Zura até a fundação do Monit360.
 - [Monit360 — IXC + OPA Suite](https://www.monit360.solutions/ixc-opa-suite): Produto para provedores de internet.

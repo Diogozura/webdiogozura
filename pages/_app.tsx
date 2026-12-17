@@ -1,13 +1,30 @@
 import { useEffect, useState } from 'react'
 import type { AppProps } from 'next/app'
 import Head from 'next/head'
+import localFont from 'next/font/local'
 import Script from 'next/script'
 import { DefaultSeo } from 'next-seo';
-import { ThemeProvider } from '@/src/theme/ThemeContext';
 import { Layout } from '@/src/components/Layout/Layout';
 import { SITE_JSON_LD } from '@/src/lib/structuredData';
 import { CONSENT_EVENT, getStoredConsent } from '@/src/lib/consent';
 import '@/styles/globals.css';
+
+const sofia = localFont({
+  src: '../src/fonts/sofia-sans-latin-wght-normal.woff2',
+  weight: '100 900',
+  variable: '--font-sofia',
+  display: 'swap',
+});
+const sofiaCond = localFont({
+  src: '../src/fonts/sofia-sans-semi-condensed-latin-wght-normal.woff2',
+  weight: '100 900',
+  variable: '--font-sofia-cond',
+  display: 'swap',
+});
+
+const TITLE = 'TI, automação e IA para empresas | Diogo Zura';
+const DESCRIPTION =
+  'Resolvo a TI da sua empresa com os sistemas que ela já usa: integrações, automação, atendimento com IA e sites.';
 
 export default function App({ Component, pageProps }: AppProps) {
   const [cookiesAccepted, setCookiesAccepted] = useState(false);
@@ -25,18 +42,20 @@ export default function App({ Component, pageProps }: AppProps) {
     <>
       <DefaultSeo
         titleTemplate="%s"
-        defaultTitle="Diogo Zura — Tecnologia, IA e Automação para Empresas"
-        description="IA, automação e sistemas para sua empresa ganhar tempo e economizar. Atendimento com IA no WhatsApp, automação de processos, integrações e sites."
+        defaultTitle={TITLE}
+        description={DESCRIPTION}
         openGraph={{
           type: 'website',
           url: 'https://www.diogozura.com',
-          title: 'Diogo Zura — Tecnologia, IA e Automação para Empresas',
-          description: 'IA, automação e sistemas para sua empresa ganhar tempo e economizar. Atendimento com IA no WhatsApp, automação de processos, integrações e sites.',
+          title: TITLE,
+          description: DESCRIPTION,
           locale: 'pt_BR',
           images: [
             {
-              url: 'https://www.diogozura.com/hero-link-preview-diogo-zura-v2.png',
-              alt: 'Diogo Zura — Tecnologia, IA e automação para empresas',
+              url: 'https://www.diogozura.com/hero-link-preview-diogo-zura-v3.png',
+              width: 1200,
+              height: 630,
+              alt: 'Resolvo a TI da sua empresa com os sistemas que ela já usa. Diogo Zura',
             },
           ],
         }}
@@ -46,7 +65,7 @@ export default function App({ Component, pageProps }: AppProps) {
         <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
         <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
-        <meta name="theme-color" content="#0b0a14" />
+        <meta name="theme-color" content="#ffffff" />
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="author" content="Diogo Zura" />
@@ -72,11 +91,11 @@ export default function App({ Component, pageProps }: AppProps) {
         </>
       )}
 
-      <ThemeProvider>
+      <div className={`site ${sofia.variable} ${sofiaCond.variable}`}>
         <Layout>
           <Component {...pageProps} />
         </Layout>
-      </ThemeProvider>
+      </div>
     </>
   )
 }

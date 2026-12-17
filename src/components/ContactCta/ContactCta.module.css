@@ -1,32 +1,32 @@
-.box {
-  text-align: center;
-  padding: 56px 28px;
-  border-radius: var(--radius-lg);
-  background: var(--gradient-primary);
-  color: #fff;
+.faixa {
+  margin-top: var(--entre-secoes);
+  background: var(--amarelo);
+}
+
+.conteudo {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 14px;
+  justify-content: space-between;
+  gap: 28px 56px;
+  padding-top: clamp(48px, 6vw, 80px);
+  padding-bottom: clamp(48px, 6vw, 80px);
 }
 
-.box h2 {
-  font-size: clamp(24px, 4vw, 34px);
+.conteudo h2 {
+  flex: 1 1 320px;
+  max-width: 720px;
 }
 
-.phone {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-size: clamp(30px, 5.5vw, 46px);
-  font-weight: 800;
-  letter-spacing: -0.02em;
+.botao {
+  background: var(--indigo-escuro);
+  color: var(--branco);
 }
 
-.call {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-weight: 600;
-  opacity: 0.9;
+.botao:hover {
+  background: var(--tinta);
+}
+
+.botao:focus-visible {
+  outline-color: var(--indigo);
 }

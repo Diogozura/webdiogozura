@@ -1,0 +1,80 @@
+.topo {
+  padding-top: clamp(24px, 4vw, 56px);
+}
+
+.abertura {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px 56px;
+  margin-bottom: clamp(36px, 5vw, 60px);
+}
+
+.abertura h1 {
+  flex: 1 1 600px;
+  min-width: 0;
+  max-width: 760px;
+}
+
+.apoio {
+  flex: 1 1 320px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.titulo {
+  max-width: 900px;
+}
+
+.nevoa {
+  margin-top: var(--entre-secoes);
+  background: var(--nevoa);
+}
+
+.comeco {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 72px;
+  padding-top: clamp(56px, 7vw, 88px);
+  padding-bottom: clamp(56px, 7vw, 88px);
+}
+
+.comeco h2 {
+  flex: 1 1 280px;
+  max-width: 420px;
+}
+
+.comeco ul {
+  flex: 2 1 320px;
+  min-width: 0;
+  max-width: 640px;
+  list-style: none;
+}
+
+.comeco li {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--linha);
+  font-size: var(--t-item);
+  line-height: 1.4;
+}
+
+.comeco li:first-child {
+  padding-top: 0;
+}
+
+.outras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  padding-top: 56px;
+}
+
+@media (max-width: 760px) {
+  .abertura h1 {
+    flex-basis: 100%;
+  }
+}

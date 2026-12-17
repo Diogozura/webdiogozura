@@ -1,0 +1,155 @@
+.painel {
+  padding: clamp(18px, 3vw, 40px);
+  border-radius: var(--canto-painel);
+  background: var(--indigo-escuro);
+  color: var(--branco);
+}
+
+.abas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.abas button {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 2px solid #6672bd;
+  border-radius: var(--canto);
+  background: transparent;
+  color: var(--branco);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.abas button:hover {
+  border-color: var(--branco);
+}
+
+.abas button[aria-pressed='true'] {
+  background: var(--amarelo);
+  border-color: var(--amarelo);
+  color: var(--tinta);
+}
+
+.abas button:focus-visible {
+  outline-color: var(--branco);
+}
+
+.legenda,
+.legendaFinal {
+  font-weight: 600;
+  color: var(--texto-painel);
+}
+
+.legenda {
+  margin-bottom: 12px;
+}
+
+.legendaFinal {
+  margin-top: 14px;
+}
+
+.usa,
+.passa {
+  display: grid;
+  list-style: none;
+}
+
+.usa {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.passa {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.usa li,
+.passa li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.usa li {
+  padding: 0 clamp(3px, 0.7vw, 10px);
+}
+
+.passa li {
+  padding: 0 clamp(3px, 0.9vw, 14px);
+}
+
+.sistema {
+  flex: 1;
+  width: 100%;
+  min-height: 76px;
+  padding: 10px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: var(--canto);
+  background: var(--branco);
+  color: var(--tinta);
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: clamp(15px, 2vw, 25px);
+  line-height: 1.1;
+}
+
+.porta {
+  width: 26px;
+  height: 14px;
+  border: 2px solid #8c97d6;
+  border-top: 0;
+  border-radius: 0 0 4px 4px;
+  background: #0e1438;
+}
+
+.cabos {
+  width: 100%;
+  height: clamp(110px, 13vw, 170px);
+  animation: ligar 0.7s cubic-bezier(0.3, 0, 0.2, 1);
+}
+
+.cabos path {
+  fill: none;
+  stroke-width: 5;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.plugue {
+  width: 26px;
+  height: 14px;
+  border-radius: 4px 4px 0 0;
+  background: var(--cabo);
+}
+
+.resultado {
+  flex: 1;
+  width: 100%;
+  padding: clamp(8px, 1.6vw, 20px);
+  border: 2px solid var(--cabo);
+  border-radius: var(--canto);
+  font-size: clamp(15px, 1.5vw, 20px);
+  font-weight: 500;
+  line-height: 1.3;
+  hyphens: auto;
+}
+
+@keyframes ligar {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cabos {
+    animation: none;
+  }
+}

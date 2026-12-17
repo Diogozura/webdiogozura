@@ -1,7 +1,7 @@
 .panel {
   width: 100%;
   max-width: 560px;
-  margin: 0 auto;
+  
   background: var(--bg-alt);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -17,23 +17,21 @@
   border: none;
   background: transparent;
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 600;
   text-decoration: underline;
 }
 
 .progressLabel {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
   margin-bottom: 10px;
 }
 
 .progressBar {
   height: 4px;
-  border-radius: 999px;
+  border-radius: var(--canto);
   background: var(--border);
   overflow: hidden;
   margin-bottom: 24px;
@@ -46,14 +44,14 @@
 }
 
 .stepTitle {
-  font-size: 22px;
+  font-size: 25px;
   font-weight: 800;
   margin-bottom: 8px;
 }
 
 .stepSubtitle {
   color: var(--text-muted);
-  font-size: 14px;
+  font-size: 16px;
   margin-bottom: 20px;
 }
 
@@ -65,7 +63,7 @@
 }
 
 .field label {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -74,11 +72,11 @@
 .field textarea {
   padding: 12px 14px;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--border);
+  border: 1px solid #7d86a3;
   background: var(--bg);
   color: var(--text);
   font-family: inherit;
-  font-size: 15px;
+  font-size: 17px;
 }
 
 .field textarea {
@@ -94,12 +92,13 @@
 }
 
 .choiceButton {
+  min-height: 44px;
   padding: 10px 16px;
-  border-radius: 999px;
+  border-radius: var(--canto);
   border: 1px solid var(--border);
   background: var(--bg);
   color: var(--text);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
 }
 
@@ -126,11 +125,11 @@
   align-items: center;
   gap: 8px;
   padding: 8px 14px 8px 8px;
-  border-radius: 999px;
+  border-radius: var(--canto);
   border: 1px solid var(--border);
   background: var(--bg);
   color: var(--text);
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -161,7 +160,7 @@
 
 .messagePreview {
   white-space: pre-wrap;
-  font-size: 13px;
+  font-size: 16px;
   color: var(--text-muted);
   line-height: 1.6;
   max-height: 220px;

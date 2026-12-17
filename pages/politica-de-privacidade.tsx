@@ -1,13 +1,13 @@
 import { NextSeo } from 'next-seo';
 import styles from '@/styles/PoliticaDePrivacidade.module.css';
 
-const LAST_UPDATED = '30 de agosto de 2026';
+const LAST_UPDATED = '16 de dezembro de 2026';
 
 export default function PoliticaDePrivacidade() {
   return (
     <>
       <NextSeo
-        title="Política de Privacidade — Diogo Zura"
+        title="Política de Privacidade | Diogo Zura"
         description="Política de Privacidade de diogozura.com: quais dados coletamos, uso de cookies e analytics, e como exercer seus direitos previstos na LGPD."
         canonical="https://www.diogozura.com/politica-de-privacidade"
         noindex
@@ -52,8 +52,7 @@ export default function PoliticaDePrivacidade() {
             <p>Usamos cookies divididos em duas categorias:</p>
             <ul>
               <li>
-                <strong>Necessários:</strong> guardam apenas a sua preferência de tema/cor do site e a
-                sua escolha neste aviso de cookies. Não podem ser desativados e não enviam dados a
+                <strong>Necessários:</strong> guardam apenas a sua escolha neste aviso de cookies. Não podem ser desativados e não enviam dados a
                 terceiros.
               </li>
               <li>

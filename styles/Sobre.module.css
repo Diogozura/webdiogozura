@@ -1,65 +1,73 @@
-.hero {
-  padding-top: 72px;
-  padding-bottom: 24px;
-  text-align: center;
-}
-
-@media (max-width: 640px) {
-  .hero {
-    padding-top: 48px;
-  }
-}
-
-.title {
-  font-size: clamp(32px, 5vw, 48px);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-}
-
-.lead {
-  max-width: 680px;
-  margin: 20px auto 0;
-  color: var(--text-muted);
-  font-size: 18px;
-  line-height: 1.7;
-}
-
-.timeline {
-  max-width: 720px;
-  margin: 0 auto;
+.topo {
   display: flex;
-  flex-direction: column;
-  gap: 4px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px 72px;
+  padding-top: clamp(24px, 4vw, 56px);
 }
 
-.item {
+.texto {
+  flex: 1 1 440px;
+  min-width: 0;
+}
+
+.texto p {
+  margin-top: 20px;
+}
+
+.foto {
+  flex: 1 1 300px;
+  min-width: 0;
+  max-width: 420px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--canto);
+}
+
+.trajetoria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 72px;
+}
+
+.trajetoria h2 {
+  flex: 1 1 240px;
+  max-width: 380px;
+}
+
+.trajetoria dl {
+  flex: 2 1 480px;
+  min-width: 0;
+  border-top: 2px solid var(--tinta);
+}
+
+.trajetoria dl > div {
   display: grid;
-  grid-template-columns: 90px 1fr;
-  gap: 20px;
-  padding: 24px 0;
-  border-bottom: 1px solid var(--border);
+  grid-template-columns: 140px 1fr;
+  gap: 4px 28px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--linha);
 }
 
-.item:last-child {
-  border-bottom: none;
+.trajetoria dt {
+  font-weight: 600;
+  color: var(--indigo);
+  line-height: 1.4;
 }
 
-.age {
-  font-weight: 800;
-  font-size: 20px;
-  background: var(--gradient-primary);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+.trajetoria h3 {
+  font-size: var(--t-item);
+  line-height: 1.3;
 }
 
-.item h3 {
-  font-size: 17px;
-  margin-bottom: 6px;
-}
-
-.item p {
-  color: var(--text-muted);
-  line-height: 1.6;
-  font-size: 15px;
+@media (max-width: 760px) {
+  .texto,
+  .trajetoria dl {
+    flex-basis: 100%;
+  }
+  .trajetoria dl > div {
+    grid-template-columns: 1fr;
+  }
 }
